@@ -1,0 +1,184 @@
+version = 1
+revision = 2
+requires-python = ">=3.13"
+
+[[package]]
+name = "beautifulsoup4"
+version = "4.14.0"
+source = { registry = "../../../../Lib/Python/.wheels" }
+dependencies = [
+    { name = "soupsieve" },
+    { name = "typing-extensions" },
+]
+wheels = [
+    { path = "beautifulsoup4-4.14.0-py3-none-any.whl" },
+]
+
+[[package]]
+name = "bs4"
+version = "0.0.2"
+source = { registry = "../../../../Lib/Python/.wheels" }
+dependencies = [
+    { name = "beautifulsoup4" },
+]
+wheels = [
+    { path = "bs4-0.0.2-py2.py3-none-any.whl" },
+]
+
+[[package]]
+name = "buki-parser"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "bs4" },
+    { name = "loguru" },
+    { name = "requests" },
+    { name = "win10toast" },
+    { name = "winotify" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "bs4", specifier = ">=0.0.2" },
+    { name = "loguru", specifier = ">=0.7.3" },
+    { name = "requests", specifier = ">=2.32.5" },
+    { name = "win10toast", specifier = ">=0.9" },
+    { name = "winotify", specifier = ">=1.1.0" },
+]
+
+[[package]]
+name = "certifi"
+version = "2025.8.3"
+source = { registry = "../../../../Lib/Python/.wheels" }
+wheels = [
+    { path = "certifi-2025.8.3-py3-none-any.whl" },
+]
+
+[[package]]
+name = "charset-normalizer"
+version = "3.4.3"
+source = { registry = "../../../../Lib/Python/.wheels" }
+wheels = [
+    { path = "charset_normalizer-3.4.3-cp313-cp313-win_amd64.whl" },
+]
+
+[[package]]
+name = "colorama"
+version = "0.4.6"
+source = { registry = "../../../../Lib/Python/.wheels" }
+wheels = [
+    { path = "colorama-0.4.6-py2.py3-none-any.whl" },
+]
+
+[[package]]
+name = "idna"
+version = "3.10"
+source = { registry = "../../../../Lib/Python/.wheels" }
+wheels = [
+    { path = "idna-3.10-py3-none-any.whl" },
+]
+
+[[package]]
+name = "loguru"
+version = "0.7.3"
+source = { registry = "../../../../Lib/Python/.wheels" }
+dependencies = [
+    { name = "colorama", marker = "sys_platform == 'win32'" },
+    { name = "win32-setctime", marker = "sys_platform == 'win32'" },
+]
+wheels = [
+    { path = "loguru-0.7.3-py3-none-any.whl" },
+]
+
+[[package]]
+name = "pypiwin32"
+version = "223"
+source = { registry = "../../../../Lib/Python/.wheels" }
+dependencies = [
+    { name = "pywin32" },
+]
+wheels = [
+    { path = "pypiwin32-223-py3-none-any.whl" },
+]
+
+[[package]]
+name = "pywin32"
+version = "311"
+source = { registry = "../../../../Lib/Python/.wheels" }
+wheels = [
+    { path = "pywin32-311-cp313-cp313-win_amd64.whl" },
+]
+
+[[package]]
+name = "requests"
+version = "2.32.5"
+source = { registry = "../../../../Lib/Python/.wheels" }
+dependencies = [
+    { name = "certifi" },
+    { name = "charset-normalizer" },
+    { name = "idna" },
+    { name = "urllib3" },
+]
+wheels = [
+    { path = "requests-2.32.5-py3-none-any.whl" },
+]
+
+[[package]]
+name = "setuptools"
+version = "80.9.0"
+source = { registry = "../../../../Lib/Python/.wheels" }
+wheels = [
+    { path = "setuptools-80.9.0-py3-none-any.whl" },
+]
+
+[[package]]
+name = "soupsieve"
+version = "2.8"
+source = { registry = "../../../../Lib/Python/.wheels" }
+wheels = [
+    { path = "soupsieve-2.8-py3-none-any.whl" },
+]
+
+[[package]]
+name = "typing-extensions"
+version = "4.15.0"
+source = { registry = "../../../../Lib/Python/.wheels" }
+wheels = [
+    { path = "typing_extensions-4.15.0-py3-none-any.whl" },
+]
+
+[[package]]
+name = "urllib3"
+version = "2.5.0"
+source = { registry = "../../../../Lib/Python/.wheels" }
+wheels = [
+    { path = "urllib3-2.5.0-py3-none-any.whl" },
+]
+
+[[package]]
+name = "win10toast"
+version = "0.9"
+source = { registry = "../../../../Lib/Python/.wheels" }
+dependencies = [
+    { name = "pypiwin32" },
+    { name = "setuptools" },
+]
+wheels = [
+    { path = "win10toast-0.9-py2.py3-none-any.whl" },
+]
+
+[[package]]
+name = "win32-setctime"
+version = "1.2.0"
+source = { registry = "../../../../Lib/Python/.wheels" }
+wheels = [
+    { path = "win32_setctime-1.2.0-py3-none-any.whl" },
+]
+
+[[package]]
+name = "winotify"
+version = "1.1.0"
+source = { registry = "../../../../Lib/Python/.wheels" }
+wheels = [
+    { path = "winotify-1.1.0-py3-none-any.whl" },
+]

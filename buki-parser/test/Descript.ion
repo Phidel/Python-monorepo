@@ -1,0 +1,5 @@
+﻿main.py chatGpt
+main1.py qwen
+Home.html https://buki.com.ua/nz/ страница новых заявок - на все уже откликнулась  сохранено из браузера  проблема - здесь не более 5 заявок, надо открывать полный список  онлайн https://buki.com.ua/skype_zayavki/
+Home-online.html https://buki.com.ua/skype_zayavki/
+new_orders.json внутри html есть json, заявки по пути props/initialProps/props/orders

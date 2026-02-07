@@ -1,0 +1,4 @@
+﻿buki_checker2.py win10toast: вариант с показом уведомлением через win10toast.  показал уведомление. Однако после этого скрипт выдал  WNDPROC return value cannot be converted to LRESULT  TypeError: WPARAM is simple, so must be an int object (got NoneType)    это известная проблема с win10toast (особенно в сочетании с циклическими уведомлениями).  Уведомление уходит в отдельный поток (threaded=True), библиотека не успевает корректно обработать callback от Windows → возникает TypeError.    📌 Решение: Просто показываем уведомление синхронно. Оно блокирует цикл на время показа (10 секунд), но зато без ошибок:  toaster.show_toast(      "Buki Checker",      "Есть активные заявки! Зайдите в кабинет.",      duration=10,      threaded=False # синхронный режим  )  
+buki_checker3.py вариант с winotify
+buki_checker5.py финал
+cookies.json удалить чтобы перелогиниться в скрипте
