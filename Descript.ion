@@ -1,2 +1,3 @@
 ﻿buki-parser парсер буки заявок
 spring-soon сколько осталось до даты - визуализация периода в днях
+html-table-to-markdown парсит таблицу html и конвертирует в markdown (без библиотек маркдаун, с помощью BeautifulSoup)
