@@ -10,6 +10,9 @@
 
 [Парсер буки заявок](buki-parser/readme.md)
 
+[Speechling grab](speechling-grab/readme.md) - скачивание звука с сайта [speechling.com](https://speechling.com/how-to/how-to-say-im-worried-too-in-english-1314)
+
+
 ## Разное
 
 [Сколько осталось до даты](spring-soon/readme.md) - визуализация периода в днях
